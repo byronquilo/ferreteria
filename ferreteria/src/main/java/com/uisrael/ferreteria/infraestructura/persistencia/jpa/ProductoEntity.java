@@ -35,7 +35,6 @@ public class ProductoEntity implements Serializable {
 	private BigDecimal precio_compra;
 	@Column(precision = 10, scale = 2)//crea como decimal 
 	private BigDecimal precioventa;
-	@Column(name = "estado")// se le asigna al esto activo o inactivo 
-	private boolean estado = true;// por defecto queda activo
+	private boolean estado;
 
 }

@@ -2,10 +2,7 @@ package com.uisrael.ferreteria.infraestructura.persistencia.jpa;
 
 import java.io.Serializable;
 import java.math.BigDecimal;
-import java.time.LocalDateTime;
-
-import org.hibernate.annotations.CreationTimestamp;
-
+import java.util.Date;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -27,7 +24,5 @@ public class PagoEntity implements Serializable {
 	private String metodo_pago;
 	@Column(precision = 10, scale = 2)//crea como decimal 
 	private BigDecimal monto;
-	@CreationTimestamp
-	@Column(name = "fecha_pago", updatable = false)
-	private LocalDateTime fecha_pago;
+	private Date fecha_pago;
 }

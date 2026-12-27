@@ -34,7 +34,6 @@ public class ProveedorEntity implements Serializable  {
 	private String correo;
 	@Column(length = 80)
 	private String direccion;
-	@Column(name = "estado")// se le asigna al esto activo o inactivo 
-	private boolean estado = true;// por defecto queda activo
+	private boolean estado;
 
 }

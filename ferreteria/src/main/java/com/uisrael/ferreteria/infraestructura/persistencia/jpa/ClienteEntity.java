@@ -1,9 +1,10 @@
 package com.uisrael.ferreteria.infraestructura.persistencia.jpa;
 
 import java.io.Serializable;
-import java.time.LocalDateTime;
 
-import org.hibernate.annotations.CreationTimestamp;
+import java.util.Date;
+
+
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -28,11 +29,9 @@ public class ClienteEntity implements Serializable {
 	@Column(length = 13)
 	private String telefono;
 	@Email(message = "Ingrese un correo válido")//obliga que tenga un @
-	@Column(length = 80, unique = true, nullable = false)//no deja repetir nullabe nopuede quedar vacio
+	@Column(length = 80, unique = true, nullable = false)//no deja repetir nullabe no puede quedar vacio
 	private String correo;
 	@Column(length = 80)
-	private String direccion;
-	@CreationTimestamp
-	@Column(name = "fecha_registro", updatable = false)
-	private LocalDateTime fecha_registro;
+	private String direccion;	
+	private Date fecha_registro;
 }

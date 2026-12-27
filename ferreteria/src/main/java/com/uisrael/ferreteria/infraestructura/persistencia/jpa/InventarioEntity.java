@@ -1,9 +1,8 @@
 package com.uisrael.ferreteria.infraestructura.persistencia.jpa;
 
 import java.io.Serializable;
-import java.time.LocalDateTime;
+import java.util.Date;
 
-import org.hibernate.annotations.CreationTimestamp;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -28,8 +27,6 @@ public class InventarioEntity implements Serializable {
 	private int stock_minimo;
 	@Column(length = 50)
 	private String ubicacion_bodega;
-	@CreationTimestamp
-	@Column(name = "fecha_actualizacion", updatable = false)
-	private LocalDateTime fecha_actualizacion;
+	private Date fecha_actualizacion;
 
 }

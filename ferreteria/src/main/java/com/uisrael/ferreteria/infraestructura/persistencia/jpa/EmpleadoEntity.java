@@ -2,17 +2,13 @@ package com.uisrael.ferreteria.infraestructura.persistencia.jpa;
 
 import java.io.Serializable;
 import java.math.BigDecimal;
-import java.time.LocalDateTime;
-
-import org.hibernate.annotations.CreationTimestamp;
+import java.util.Date;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
-import jakarta.persistence.JoinColumn;
-import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 import jakarta.validation.constraints.Email;
 import lombok.Data;
@@ -24,9 +20,7 @@ public class EmpleadoEntity implements Serializable {
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Id
 	private int id_empleado;
-	@ManyToOne
-	@JoinColumn(name = "id_rol", nullable = false)
-	private RolEntity rol;
+	private int id_rol;
 	@Column(length = 10)
 	private String cedula;
 	@Column(length = 80)
@@ -38,9 +32,6 @@ public class EmpleadoEntity implements Serializable {
 	private String correo;
 	@Column(precision = 10, scale = 2)//crea como decimal 
 	private BigDecimal sueldo;
-	@CreationTimestamp
-	@Column(name = "fecha_ingreso", updatable = false)
-	private LocalDateTime fecha_ingreso;
-	@Column(name = "estado")// se le asigna al esto activo o inactivo 
-	private boolean estado = true;// por defecto queda activo
+	private Date fecha_ingreso;
+	private boolean estado;
 }
