@@ -4,9 +4,9 @@ import lombok.Data;
 
 @Data
 public class ProveedorRequestDTO {
-	private int id_proveedor;
+	private int idProveedor;
 	private String ruc;
-	private String nombre_empresa;
+	private String nombreEmpresa;
 	private String contacto;
 	private String telefono;
 	private String correo;

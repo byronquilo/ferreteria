@@ -27,9 +27,9 @@ public class EmpleadoRepositorioImp implements IEmpleadoRepositorio {
 	}
 
 	@Override
-	public Optional<Empleado> buscarPorId(int id_empleado) {
+	public Optional<Empleado> buscarPorId(int idEmpleado) {
 		// TODO Auto-generated method stub
-		return jpaRepositorio.findById(id_empleado).map(entityMapper:: toDominio);
+		return jpaRepositorio.findById(idEmpleado).map(entityMapper:: toDominio);
 	}
 
 	@Override
@@ -39,8 +39,8 @@ public class EmpleadoRepositorioImp implements IEmpleadoRepositorio {
 	}
 
 	@Override
-	public void eliminar(int id_empleado) {
-		jpaRepositorio.deleteById(id_empleado);
+	public void eliminar(int idEmpleado) {
+		jpaRepositorio.deleteById(idEmpleado);
 		
 	}
 

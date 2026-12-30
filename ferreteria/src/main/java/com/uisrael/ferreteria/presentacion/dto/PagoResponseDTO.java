@@ -4,28 +4,28 @@ import java.math.BigDecimal;
 import java.util.Date;
 
 public class PagoResponseDTO {
-	private int id_pago;
-	private int id_venta;
-	private String metodo_pago;
+	private int idPago;
+	private int idVenta;
+	private String metodoPago;
 	private BigDecimal monto;
-	private Date fecha_pago;
-	public int getId_pago() {
-		return id_pago;
+	private Date fechaPago;
+	public int getIdPago() {
+		return idPago;
 	}
-	public void setId_pago(int id_pago) {
-		this.id_pago = id_pago;
+	public void setIdPago(int idPago) {
+		this.idPago = idPago;
 	}
-	public int getId_venta() {
-		return id_venta;
+	public int getIdVenta() {
+		return idVenta;
 	}
-	public void setId_venta(int id_venta) {
-		this.id_venta = id_venta;
+	public void setIdVenta(int idVenta) {
+		this.idVenta = idVenta;
 	}
-	public String getMetodo_pago() {
-		return metodo_pago;
+	public String getMetodoPago() {
+		return metodoPago;
 	}
-	public void setMetodo_pago(String metodo_pago) {
-		this.metodo_pago = metodo_pago;
+	public void setMetodoPago(String metodoPago) {
+		this.metodoPago = metodoPago;
 	}
 	public BigDecimal getMonto() {
 		return monto;
@@ -33,11 +33,10 @@ public class PagoResponseDTO {
 	public void setMonto(BigDecimal monto) {
 		this.monto = monto;
 	}
-	public Date getFecha_pago() {
-		return fecha_pago;
+	public Date getFechaPago() {
+		return fechaPago;
 	}
-	public void setFecha_pago(Date fecha_pago) {
-		this.fecha_pago = fecha_pago;
+	public void setFechaPago(Date fechaPago) {
+		this.fechaPago = fechaPago;
 	}
-
 }

@@ -4,49 +4,49 @@ import java.math.BigDecimal;
 import java.util.Date;
 
 public class VentaResponseDTO {
-	private int id_venta;
-	private int id_cliente;
-	private int id_empleado;
-	private String numero_factura;
-	private Date fecha_venta;
-	private BigDecimal sub_total;
+	private int idVenta;
+	private int idCliente;
+	private int idEmpleado;
+	private String numeroFactura;
+	private Date fechaVenta;
+	private BigDecimal subTotal;
 	private BigDecimal total;
 	private boolean estado;
-	public int getId_venta() {
-		return id_venta;
+	public int getIdVenta() {
+		return idVenta;
 	}
-	public void setId_venta(int id_venta) {
-		this.id_venta = id_venta;
+	public void setIdVenta(int idVenta) {
+		this.idVenta = idVenta;
 	}
-	public int getId_cliente() {
-		return id_cliente;
+	public int getIdCliente() {
+		return idCliente;
 	}
-	public void setId_cliente(int id_cliente) {
-		this.id_cliente = id_cliente;
+	public void setIdCliente(int idCliente) {
+		this.idCliente = idCliente;
 	}
-	public int getId_empleado() {
-		return id_empleado;
+	public int getIdEmpleado() {
+		return idEmpleado;
 	}
-	public void setId_empleado(int id_empleado) {
-		this.id_empleado = id_empleado;
+	public void setIdEmpleado(int idEmpleado) {
+		this.idEmpleado = idEmpleado;
 	}
-	public String getNumero_factura() {
-		return numero_factura;
+	public String getNumeroFactura() {
+		return numeroFactura;
 	}
-	public void setNumero_factura(String numero_factura) {
-		this.numero_factura = numero_factura;
+	public void setNumeroFactura(String numeroFactura) {
+		this.numeroFactura = numeroFactura;
 	}
-	public Date getFecha_venta() {
-		return fecha_venta;
+	public Date getFechaVenta() {
+		return fechaVenta;
 	}
-	public void setFecha_venta(Date fecha_venta) {
-		this.fecha_venta = fecha_venta;
+	public void setFechaVenta(Date fechaVenta) {
+		this.fechaVenta = fechaVenta;
 	}
-	public BigDecimal getSub_total() {
-		return sub_total;
+	public BigDecimal getSubTotal() {
+		return subTotal;
 	}
-	public void setSub_total(BigDecimal sub_total) {
-		this.sub_total = sub_total;
+	public void setSubTotal(BigDecimal subTotal) {
+		this.subTotal = subTotal;
 	}
 	public BigDecimal getTotal() {
 		return total;
@@ -60,5 +60,4 @@ public class VentaResponseDTO {
 	public void setEstado(boolean estado) {
 		this.estado = estado;
 	}
-
 }

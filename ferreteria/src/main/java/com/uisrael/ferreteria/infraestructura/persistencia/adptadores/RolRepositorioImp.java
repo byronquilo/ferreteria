@@ -26,9 +26,9 @@ public class RolRepositorioImp implements IRolRepositorio{
 	}
 
 	@Override
-	public Optional<Rol> buscarPorId(int id_rol) {
+	public Optional<Rol> buscarPorId(int idRol) {
 		// TODO Auto-generated method stub
-		return jpaRepositorio.findById(id_rol).map(entityMapper::toDominio);
+		return jpaRepositorio.findById(idRol).map(entityMapper::toDominio);
 	}
 
 
@@ -39,8 +39,8 @@ public class RolRepositorioImp implements IRolRepositorio{
 	}
 
 	@Override
-	public void eliminar(int id_rol) {
-		jpaRepositorio.deleteById(id_rol);
+	public void eliminar(int idRol) {
+		jpaRepositorio.deleteById(idRol);
 		
 	}
 

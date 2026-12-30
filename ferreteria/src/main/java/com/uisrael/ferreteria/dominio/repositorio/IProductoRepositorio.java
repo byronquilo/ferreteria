@@ -7,7 +7,7 @@ import com.uisrael.ferreteria.dominio.entidades.Producto;
 
 public interface IProductoRepositorio {
 	Producto guardar (Producto producto);
-	Optional<Producto>buscarPorId(int id_producto);
+	Optional<Producto>buscarPorId(int idProducto);
 	List<Producto>listarProducto();
-	void eliminar (int id_producto);
+	void eliminar (int idProducto);
 }

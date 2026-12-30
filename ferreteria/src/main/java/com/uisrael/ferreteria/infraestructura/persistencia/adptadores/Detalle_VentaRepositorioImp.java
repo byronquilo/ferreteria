@@ -28,9 +28,9 @@ public class Detalle_VentaRepositorioImp implements IDetalle_VentaRepositorio {
 	}
 
 	@Override
-	public Optional<Detalle_Venta> buscarPorId(int id_detalle_venta) {
+	public Optional<Detalle_Venta> buscarPorId(int idDetalleVenta) {
 		// TODO Auto-generated method stub
-		return jpaRepositorio.findById(id_detalle_venta).map(entityMapper::toDominio);
+		return jpaRepositorio.findById(idDetalleVenta).map(entityMapper::toDominio);
 	}
 	
 
@@ -41,8 +41,8 @@ public class Detalle_VentaRepositorioImp implements IDetalle_VentaRepositorio {
 	}
 
 	@Override
-	public void elminar(int id_detalle_venta) {
-		jpaRepositorio.deleteById(id_detalle_venta);
+	public void elminar(int idDetalleVenta) {
+		jpaRepositorio.deleteById(idDetalleVenta);
 		
 	}
 

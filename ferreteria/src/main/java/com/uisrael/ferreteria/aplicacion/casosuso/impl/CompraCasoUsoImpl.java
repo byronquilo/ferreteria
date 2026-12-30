@@ -21,9 +21,9 @@ public class CompraCasoUsoImpl implements ICompraCasoUso {
 	}
 
 	@Override
-	public Compra buscarPorId(int id_compra) {
+	public Compra buscarPorId(int idCompra) {
 		// TODO Auto-generated method stub
-		return repositorio.buscarPorId(id_compra).orElseThrow(() -> new RuntimeException("Compra no encontrado"));
+		return repositorio.buscarPorId(idCompra).orElseThrow(() -> new RuntimeException("Compra no encontrado"));
 	}
 
 	@Override
@@ -33,9 +33,9 @@ public class CompraCasoUsoImpl implements ICompraCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id_compra) {
+	public void eliminar(int idCompra) {
 		// TODO Auto-generated method stub
-		repositorio.eliminar(id_compra);
+		repositorio.eliminar(idCompra);
 	}
 
 }

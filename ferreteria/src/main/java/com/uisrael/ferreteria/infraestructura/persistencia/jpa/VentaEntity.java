@@ -22,14 +22,14 @@ public class VentaEntity implements Serializable {
 	private static final long serialVersionUID = 1L;
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Id
-	private int id_venta;
-	private int id_cliente;
-	private int id_empleado;
+	private int idVenta;
+	private int idCliente;
+	private int idEmpleado;
 	@Column(length = 30)
-	private String numero_factura;
-	private Date fecha_venta;
+	private String numeroFactura;
+	private Date fechaVenta;
 	@Column(precision = 10, scale = 2)//crea como decimal 
-	private BigDecimal sub_total;
+	private BigDecimal subTotal;
 	@Column(precision = 10, scale = 2)//crea como decimal 
 	private BigDecimal total;
 	private boolean estado;

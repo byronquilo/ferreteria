@@ -18,11 +18,11 @@ public class PagoEntity implements Serializable {
 	private static final long serialVersionUID = 1L;
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Id
-	private int id_pago;
-	private int id_venta;
+	private int idPago;
+	private int idVenta;
 	@Column(length = 50)
-	private String metodo_pago;
+	private String metodoPago;
 	@Column(precision = 10, scale = 2)//crea como decimal 
 	private BigDecimal monto;
-	private Date fecha_pago;
+	private Date fechaPago;
 }

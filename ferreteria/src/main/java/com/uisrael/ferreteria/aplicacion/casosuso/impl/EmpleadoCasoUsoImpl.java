@@ -22,9 +22,9 @@ public class EmpleadoCasoUsoImpl implements IEmpleadoCasoUso {
 	}
 
 	@Override
-	public Empleado buscarPorId(int id_empleado) {
+	public Empleado buscarPorId(int idEmpleado) {
 		// TODO Auto-generated method stub
-		return repositorio.buscarPorId(id_empleado).orElseThrow(() -> new RuntimeException("Producto no encontrado"));
+		return repositorio.buscarPorId(idEmpleado).orElseThrow(() -> new RuntimeException("Producto no encontrado"));
 	}
 
 	@Override
@@ -34,9 +34,9 @@ public class EmpleadoCasoUsoImpl implements IEmpleadoCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id_empleado) {
+	public void eliminar(int idEmpleado) {
 		// TODO Auto-generated method stub
-		repositorio.eliminar(id_empleado);
+		repositorio.eliminar(idEmpleado);
 	}
 
 }

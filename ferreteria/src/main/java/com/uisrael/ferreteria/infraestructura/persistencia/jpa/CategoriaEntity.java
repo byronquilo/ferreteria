@@ -19,7 +19,7 @@ public class CategoriaEntity implements Serializable {/**
 	private static final long serialVersionUID = 1L;
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Id
-	private int id_categoria;
+	private int idCategoria;
 	@Column(length = 80)
 	private String nombre;
 	@Column(length = 200)

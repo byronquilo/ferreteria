@@ -21,9 +21,9 @@ public class CategoriaCasoUsoImpl implements ICategoriaCasoUso{
 	}
 
 	@Override
-	public Categoria buscarPorId(int id_categoria) {
+	public Categoria buscarPorId(int idCategoria) {
 		// validacion
-		return  repositorio.buscarPorId(id_categoria).orElseThrow(() -> new RuntimeException("Categoria no encontrado"));
+		return  repositorio.buscarPorId(idCategoria).orElseThrow(() -> new RuntimeException("Categoria no encontrado"));
 	}
 
 	@Override
@@ -33,9 +33,9 @@ public class CategoriaCasoUsoImpl implements ICategoriaCasoUso{
 	}
 
 	@Override
-	public void elminar(int id_categoria) {
+	public void elminar(int idCategoria) {
 		// TODO Auto-generated method stub
-		repositorio.elminar(id_categoria);
+		repositorio.elminar(idCategoria);
 		
 	}
 

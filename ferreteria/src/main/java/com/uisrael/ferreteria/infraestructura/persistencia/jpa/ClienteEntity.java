@@ -21,7 +21,7 @@ public class ClienteEntity implements Serializable {
 	private static final long serialVersionUID = 1L;
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Id
-	private int id_cliente;
+	private int idCliente;
 	@Column(length = 80)
 	private String identificacion;
 	@Column(length = 80)
@@ -33,5 +33,5 @@ public class ClienteEntity implements Serializable {
 	private String correo;
 	@Column(length = 80)
 	private String direccion;	
-	private Date fecha_registro;
+	private Date fechaRegistro;
 }

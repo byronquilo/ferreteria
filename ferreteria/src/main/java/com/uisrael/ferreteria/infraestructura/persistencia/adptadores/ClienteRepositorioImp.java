@@ -27,8 +27,8 @@ public class ClienteRepositorioImp implements IClienteRepositorio {
 	}
 
 	@Override
-	public Optional<Cliente> buscarPorId(int id_cliente) {
-		  return jpaRepositorio.findById(id_cliente).map(entityMapper::toDominio);
+	public Optional<Cliente> buscarPorId(int idCliente) {
+		  return jpaRepositorio.findById(idCliente).map(entityMapper::toDominio);
 	}
 
 	@Override
@@ -37,8 +37,8 @@ public class ClienteRepositorioImp implements IClienteRepositorio {
 	}
 
 	@Override
-	public void elminar(int id_cliente) {
-		jpaRepositorio.deleteById(id_cliente);
+	public void elminar(int idCliente) {
+		jpaRepositorio.deleteById(idCliente);
 	}
 
 }

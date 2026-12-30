@@ -7,8 +7,8 @@ import com.uisrael.ferreteria.dominio.entidades.Categoria;
 
 public interface ICategoriaCasoUso {
 	Categoria guardar(Categoria categoria);
-	Categoria buscarPorId(int id_categoria);
+	Categoria buscarPorId(int idCategoria);
 	List<Categoria>listarCategoria();
-	void elminar (int id_categoria );
+	void elminar (int idCategoria );
 
 }

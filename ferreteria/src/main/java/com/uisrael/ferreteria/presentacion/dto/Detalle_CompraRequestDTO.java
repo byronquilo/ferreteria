@@ -5,11 +5,11 @@ import java.math.BigDecimal;
 import lombok.Data;
 @Data
 public class Detalle_CompraRequestDTO {
-	private int id_detalle_compra;
-	private int id_compra;
-	private int id_producto;
+	private int idDetalleCompra;
+	private int idCompra;
+	private int idProducto;
 	private int cantidad;
-	private BigDecimal precio_unitario;
+	private BigDecimal precioUnitario;
 	private BigDecimal subtotal;
 
 }

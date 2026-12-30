@@ -1,14 +1,14 @@
 package com.uisrael.ferreteria.presentacion.dto;
 
 public class RolResponseDTO {
-	private int id_rol;
+	private int idRol;
 	private String nombre;
 	private String descripcion;
-	public int getId_rol() {
-		return id_rol;
+	public int getIdRol() {
+		return idRol;
 	}
-	public void setId_rol(int id_rol) {
-		this.id_rol = id_rol;
+	public void setIdRol(int idRol) {
+		this.idRol = idRol;
 	}
 	public String getNombre() {
 		return nombre;

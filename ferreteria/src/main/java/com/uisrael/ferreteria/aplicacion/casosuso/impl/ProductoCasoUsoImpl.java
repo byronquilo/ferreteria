@@ -20,9 +20,9 @@ public class ProductoCasoUsoImpl implements IProductoCasoUso {
 	}
 
 	@Override
-	public Producto buscaPorId(int id_producto) {
+	public Producto buscaPorId(int idProducto) {
 		// TODO Auto-generated method stub
-		return repositorio.buscarPorId(id_producto).orElseThrow(() -> new RuntimeException("Producto no encontrado"));
+		return repositorio.buscarPorId(idProducto).orElseThrow(() -> new RuntimeException("Producto no encontrado"));
 	}
 
 	@Override
@@ -32,9 +32,9 @@ public class ProductoCasoUsoImpl implements IProductoCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id_producto) {
+	public void eliminar(int idProducto) {
 		// TODO Auto-generated method stub
-		repositorio.eliminar(id_producto);
+		repositorio.eliminar(idProducto);
 	}
 
 }

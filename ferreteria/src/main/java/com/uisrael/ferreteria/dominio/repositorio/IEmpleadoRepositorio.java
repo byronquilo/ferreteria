@@ -7,8 +7,8 @@ import com.uisrael.ferreteria.dominio.entidades.Empleado;
 
 public interface IEmpleadoRepositorio {
 	Empleado guardar (Empleado empleado);
-	Optional<Empleado>buscarPorId(int id_empleado);
+	Optional<Empleado>buscarPorId(int idEmpleado);
 	List<Empleado>listarEmpleado();
-	void eliminar (int id_empleado);
+	void eliminar (int idEmpleado);
 
 }

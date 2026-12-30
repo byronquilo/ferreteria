@@ -21,9 +21,9 @@ public class InventarioCasoUsoImpl implements IInventarioCasoUso{
 	}
 
 	@Override
-	public Inventario buscarPorId(int id_inevtario) {
+	public Inventario buscarPorId(int idInventario) {
 		// TODO Auto-generated method stub
-		return repositorio.buscarPorId(id_inevtario).orElseThrow(() -> new RuntimeException("Inventario no encontrado"));
+		return repositorio.buscarPorId(idInventario).orElseThrow(() -> new RuntimeException("Inventario no encontrado"));
 	}
 
 	@Override
@@ -33,9 +33,9 @@ public class InventarioCasoUsoImpl implements IInventarioCasoUso{
 	}
 
 	@Override
-	public void eliminar(int id_inevtario) {
+	public void eliminar(int idInventario) {
 		// TODO Auto-generated method stub
-		repositorio.eliminar(id_inevtario);
+		repositorio.eliminar(idInventario);
 	}
 
 }

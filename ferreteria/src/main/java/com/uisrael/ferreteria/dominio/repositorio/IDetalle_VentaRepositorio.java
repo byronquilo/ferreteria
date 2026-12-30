@@ -7,8 +7,8 @@ import com.uisrael.ferreteria.dominio.entidades.Detalle_Venta;
 
 public interface IDetalle_VentaRepositorio {
 	Detalle_Venta guardar (Detalle_Venta detalle_venta);
-	Optional<Detalle_Venta>buscarPorId(int id_detalle_venta );
+	Optional<Detalle_Venta>buscarPorId(int idDetalleCompra );
 	List<Detalle_Venta>listarDetalle_Venta();
-	void elminar (int id_detalle_venta);
+	void elminar (int idDetalleCompra);
 
 }

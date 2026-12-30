@@ -28,9 +28,9 @@ public class ProveedorRepositorioImp implements IProveedorRepositorio {
 	}
 
 	@Override
-	public Optional<Proveedor> buscarPorId(int id_proveedor) {
+	public Optional<Proveedor> buscarPorId(int idProveedor) {
 		// TODO Auto-generated method stub
-		return jpaRepositorio.findById(id_proveedor).map(entityMapper::toDominio);
+		return jpaRepositorio.findById(idProveedor).map(entityMapper::toDominio);
 	}
 
 	@Override
@@ -40,8 +40,8 @@ public class ProveedorRepositorioImp implements IProveedorRepositorio {
 	}
 
 	@Override
-	public void eliminar(int id_proveedor) {
-		jpaRepositorio.deleteById(id_proveedor);
+	public void eliminar(int idProveedor) {
+		jpaRepositorio.deleteById(idProveedor);
 		
 	}
 

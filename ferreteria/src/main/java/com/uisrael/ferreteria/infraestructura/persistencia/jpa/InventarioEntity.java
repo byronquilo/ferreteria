@@ -19,14 +19,14 @@ public class InventarioEntity implements Serializable {
 	private static final long serialVersionUID = 1L;
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Id
-	private int id_inevtario;
-	private int id_producto;
+	private int idInventario;
+	private int idProducto;
 	@Column(length = 11)
-	private int stock_actual;
+	private int stockActual;
 	@Column(length = 11)
-	private int stock_minimo;
+	private int stockMinimo;
 	@Column(length = 50)
-	private String ubicacion_bodega;
-	private Date fecha_actualizacion;
+	private String ubicacionBodega;
+	private Date fechaActualizacion;
 
 }

@@ -22,9 +22,9 @@ public class VentaCasoUsoImpl implements IVentaCasoUso{
 	}
 
 	@Override
-	public Venta buscarPorId(int id_venta) {
+	public Venta buscarPorId(int idVenta) {
 		// TODO Auto-generated method stub
-		return repositorio.buscarPorId(id_venta).orElseThrow(() -> new RuntimeException("Venta no encontrado"));
+		return repositorio.buscarPorId(idVenta).orElseThrow(() -> new RuntimeException("Venta no encontrado"));
 	}
 
 	@Override
@@ -34,9 +34,9 @@ public class VentaCasoUsoImpl implements IVentaCasoUso{
 	}
 
 	@Override
-	public void elminar(int id_venta) {
+	public void elminar(int idVenta) {
 		// TODO Auto-generated method stub
-		repositorio.elminar(id_venta);
+		repositorio.elminar(idVenta);
 	}
 
 }

@@ -20,9 +20,9 @@ public class ProductoEntity implements Serializable {
 	private static final long serialVersionUID = 1L;
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Id
-	private int id_producto;
-	private int id_categoria;
-	private int id_proveedor;
+	private int idProducto;
+	private int idCategoria;
+	private int idProveedor;
 	@Column(length = 30)
 	private String codigo;
 	@Column(length = 150)
@@ -30,11 +30,11 @@ public class ProductoEntity implements Serializable {
 	@Column(length = 30)
 	private String marca;
 	@Column(length = 20)
-	private String unidad_medida;
+	private String unidadMedida;
 	@Column(precision = 10, scale = 2)//crea como decimal 
-	private BigDecimal precio_compra;
+	private BigDecimal precioCompra;
 	@Column(precision = 10, scale = 2)//crea como decimal 
-	private BigDecimal precioventa;
+	private BigDecimal precioVenta;
 	private boolean estado;
 
 }

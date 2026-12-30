@@ -20,9 +20,9 @@ public class PagoCasoUsoImpl implements IPagoCasoUso {
 	}
 
 	@Override
-	public Pago buscarPorId(int id_pago) {
+	public Pago buscarPorId(int idPago) {
 		// TODO Auto-generated method stub
-		return repositorio.buscarPorId(id_pago).orElseThrow(() -> new RuntimeException("Pago no encontrado"));
+		return repositorio.buscarPorId(idPago).orElseThrow(() -> new RuntimeException("Pago no encontrado"));
 	}
 
 	@Override
@@ -32,9 +32,9 @@ public class PagoCasoUsoImpl implements IPagoCasoUso {
 	}
 
 	@Override
-	public void elminar(int id_pago) {
+	public void elminar(int idPago) {
 		// TODO Auto-generated method stub
-		repositorio.elminar(id_pago);
+		repositorio.elminar(idPago);
 
 	}
 

@@ -5,7 +5,7 @@ import lombok.Data;
 
 @Data
 public class CategoriaRequestDTO {
-	private int id_categoria;
+	private int idCategoria;
 	@NotBlank
 	private String nombre;
 	private String descripcion;

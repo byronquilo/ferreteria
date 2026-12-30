@@ -1,19 +1,19 @@
 package com.uisrael.ferreteria.presentacion.dto;
 
 public class ProveedorResponseDTO {
-	private int id_proveedor;
+	private int idProveedor;
 	private String ruc;
-	private String nombre_empresa;
+	private String nombreEmpresa;
 	private String contacto;
 	private String telefono;
 	private String correo;
 	private String direccion;
 	private boolean estado;
-	public int getId_proveedor() {
-		return id_proveedor;
+	public int getIdProveedor() {
+		return idProveedor;
 	}
-	public void setId_proveedor(int id_proveedor) {
-		this.id_proveedor = id_proveedor;
+	public void setIdProveedor(int idProveedor) {
+		this.idProveedor = idProveedor;
 	}
 	public String getRuc() {
 		return ruc;
@@ -21,11 +21,11 @@ public class ProveedorResponseDTO {
 	public void setRuc(String ruc) {
 		this.ruc = ruc;
 	}
-	public String getNombre_empresa() {
-		return nombre_empresa;
+	public String getNombreEmpresa() {
+		return nombreEmpresa;
 	}
-	public void setNombre_empresa(String nombre_empresa) {
-		this.nombre_empresa = nombre_empresa;
+	public void setNombreEmpresa(String nombreEmpresa) {
+		this.nombreEmpresa = nombreEmpresa;
 	}
 	public String getContacto() {
 		return contacto;
@@ -57,5 +57,4 @@ public class ProveedorResponseDTO {
 	public void setEstado(boolean estado) {
 		this.estado = estado;
 	}
-
 }

@@ -4,56 +4,70 @@ import java.math.BigDecimal;
 
 
 public class Detalle_Compra {
-	private int id_detalle_compra;
-	private int id_compra;
-	private int id_producto;
+	private int idDetalleCompra;
+	private int idCompra;
+	private int idProducto;
 	private int cantidad;
-	private BigDecimal precio_unitario;
+	private BigDecimal precioUnitario;
 	private BigDecimal subtotal;
 	
 	public Detalle_Compra() {
 	}
-	public int getId_detalle_compra() {
-		return id_detalle_compra;
+
+	public int getIdDetalleCompra() {
+		return idDetalleCompra;
 	}
-	public void setId_detalle_compra(int id_detalle_compra) {
-		this.id_detalle_compra = id_detalle_compra;
+
+	public void setIdDetalleCompra(int idDetalleCompra) {
+		this.idDetalleCompra = idDetalleCompra;
 	}
-	public int getId_compra() {
-		return id_compra;
+
+	public int getIdCompra() {
+		return idCompra;
 	}
-	public void setId_compra(int id_compra) {
-		this.id_compra = id_compra;
+
+	public void setIdCompra(int idCompra) {
+		this.idCompra = idCompra;
 	}
-	public int getId_producto() {
-		return id_producto;
+
+	public int getIdProducto() {
+		return idProducto;
 	}
-	public void setId_producto(int id_producto) {
-		this.id_producto = id_producto;
+
+	public void setIdProducto(int idProducto) {
+		this.idProducto = idProducto;
 	}
+
 	public int getCantidad() {
 		return cantidad;
 	}
+
 	public void setCantidad(int cantidad) {
 		this.cantidad = cantidad;
 	}
-	public BigDecimal getPrecio_unitario() {
-		return precio_unitario;
+
+	public BigDecimal getPrecioUnitario() {
+		return precioUnitario;
 	}
-	public void setPrecio_unitario(BigDecimal precio_unitario) {
-		this.precio_unitario = precio_unitario;
+
+	public void setPrecioUnitario(BigDecimal precioUnitario) {
+		this.precioUnitario = precioUnitario;
 	}
+
 	public BigDecimal getSubtotal() {
 		return subtotal;
 	}
+
 	public void setSubtotal(BigDecimal subtotal) {
 		this.subtotal = subtotal;
 	}
+
 	@Override
 	public String toString() {
-		return "Detalle_Compra [id_detalle_compra=" + id_detalle_compra + ", id_compra=" + id_compra + ", id_producto="
-				+ id_producto + ", cantidad=" + cantidad + ", precio_unitario=" + precio_unitario + ", subtotal="
+		return "Detalle_Compra [idDetalleCompra=" + idDetalleCompra + ", idCompra=" + idCompra + ", idProducto="
+				+ idProducto + ", cantidad=" + cantidad + ", precioUnitario=" + precioUnitario + ", subtotal="
 				+ subtotal + "]";
 	}
+	
 
 }

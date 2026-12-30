@@ -19,9 +19,9 @@ public class Detalle_VentaCasoUsoImpl implements IDetalle_VentaCasoUso{
 		return repositorio.guardar(detalle_venta);
 	}
 	@Override
-	public Detalle_Venta buscarPorId(int id_detalle_venta) {
+	public Detalle_Venta buscarPorId(int idDetalleVenta) {
 		// TODO Auto-generated method stub
-		return repositorio.buscarPorId(id_detalle_venta).orElseThrow(() -> new RuntimeException("Detalle Venta no encontrado"));
+		return repositorio.buscarPorId(idDetalleVenta).orElseThrow(() -> new RuntimeException("Detalle Venta no encontrado"));
 	}
 
 	
@@ -32,9 +32,9 @@ public class Detalle_VentaCasoUsoImpl implements IDetalle_VentaCasoUso{
 	}
 
 	@Override
-	public void elminar(int id_detalle_venta) {
+	public void elminar(int idDetalleVenta) {
 		// TODO Auto-generated method stub
-		repositorio.elminar(id_detalle_venta);
+		repositorio.elminar(idDetalleVenta);
 	}
 
 	

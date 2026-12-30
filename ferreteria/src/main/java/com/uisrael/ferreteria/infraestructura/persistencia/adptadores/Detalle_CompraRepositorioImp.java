@@ -28,8 +28,8 @@ public class Detalle_CompraRepositorioImp implements IDetalle_CompraRepositorio{
 	}
 
 	@Override
-	public Optional<Detalle_Compra> buscarPorId(int id_detalle_compra) {
-		return jpaRepositorio.findById(id_detalle_compra).map(entityMapper::toDominio);
+	public Optional<Detalle_Compra> buscarPorId(int idDetalleCompra) {
+		return jpaRepositorio.findById(idDetalleCompra).map(entityMapper::toDominio);
 	}
 
 	@Override
@@ -39,8 +39,8 @@ public class Detalle_CompraRepositorioImp implements IDetalle_CompraRepositorio{
 	}
 
 	@Override
-	public void eliminar(int id_detalle_compra) {
-		jpaRepositorio.deleteById(id_detalle_compra);
+	public void eliminar(int idDetalleCompra) {
+		jpaRepositorio.deleteById(idDetalleCompra);
 		
 	}
 

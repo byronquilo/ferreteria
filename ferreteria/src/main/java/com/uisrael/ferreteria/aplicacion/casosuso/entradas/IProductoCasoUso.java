@@ -8,8 +8,8 @@ import com.uisrael.ferreteria.dominio.entidades.Producto;
 
 public interface IProductoCasoUso {
 	Producto guardar (Producto producto);
-	Producto buscaPorId(int id_producto);
+	Producto buscaPorId(int idProducto);
 	List<Producto>listarProducto();
-	void eliminar (int id_producto);
+	void eliminar (int idProducto);
 
 }

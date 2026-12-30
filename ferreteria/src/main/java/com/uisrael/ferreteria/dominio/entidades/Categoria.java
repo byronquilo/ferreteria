@@ -2,35 +2,42 @@ package com.uisrael.ferreteria.dominio.entidades;
 
 
 public class Categoria {
-	private int id_categoria;
+	private int idCategoria;
 	private String nombre;
 	private String descripcion;
 	
 	// constructor vacio
 	public Categoria() {
 	}
-	public int getId_categoria() {
-		return id_categoria;
+	
+	public int getIdCategoria() {
+		return idCategoria;
 	}
-	public void setId_categoria(int id_categoria) {
-		this.id_categoria = id_categoria;
+
+	public void setIdCategoria(int idCategoria) {
+		this.idCategoria = idCategoria;
 	}
+
 	public String getNombre() {
 		return nombre;
 	}
+
 	public void setNombre(String nombre) {
 		this.nombre = nombre;
 	}
+
 	public String getDescripcion() {
 		return descripcion;
 	}
+
 	public void setDescripcion(String descripcion) {
 		this.descripcion = descripcion;
 	}
+
 	//to String 
 	@Override
 	public String toString() {
-		return "Categoria [id_categoria=" + id_categoria + ", nombre=" + nombre + ", descripcion=" + descripcion + "]";
+		return "Categoria [id_categoria=" + idCategoria + ", nombre=" + nombre + ", descripcion=" + descripcion + "]";
 	}
 	
 

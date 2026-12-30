@@ -4,26 +4,26 @@ import java.math.BigDecimal;
 import java.util.Date;
 
 public class EmpleadoResponseDTO {
-	private int id_empleado;
-	private int id_rol;
+	private int idEmpleado;
+	private int idRol;
 	private String cedula;
 	private String nombre;
 	private String telefono;
 	private String correo;
 	private BigDecimal sueldo;
-	private Date fecha_ingreso;
+	private Date fechaIngreso;
 	private boolean estado;
-	public int getId_empleado() {
-		return id_empleado;
+	public int getIdEmpleado() {
+		return idEmpleado;
 	}
-	public void setId_empleado(int id_empleado) {
-		this.id_empleado = id_empleado;
+	public void setIdEmpleado(int idEmpleado) {
+		this.idEmpleado = idEmpleado;
 	}
-	public int getId_rol() {
-		return id_rol;
+	public int getIdRol() {
+		return idRol;
 	}
-	public void setId_rol(int id_rol) {
-		this.id_rol = id_rol;
+	public void setIdRol(int idRol) {
+		this.idRol = idRol;
 	}
 	public String getCedula() {
 		return cedula;
@@ -55,11 +55,11 @@ public class EmpleadoResponseDTO {
 	public void setSueldo(BigDecimal sueldo) {
 		this.sueldo = sueldo;
 	}
-	public Date getFecha_ingreso() {
-		return fecha_ingreso;
+	public Date getFechaIngreso() {
+		return fechaIngreso;
 	}
-	public void setFecha_ingreso(Date fecha_ingreso) {
-		this.fecha_ingreso = fecha_ingreso;
+	public void setFechaIngreso(Date fechaIngreso) {
+		this.fechaIngreso = fechaIngreso;
 	}
 	public boolean isEstado() {
 		return estado;

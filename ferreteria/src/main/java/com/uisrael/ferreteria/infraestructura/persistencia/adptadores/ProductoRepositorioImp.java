@@ -27,9 +27,9 @@ public class ProductoRepositorioImp implements IProductoRepositorio {
 	}
 
 	@Override
-	public Optional<Producto> buscarPorId(int id_producto) {
+	public Optional<Producto> buscarPorId(int idProducto) {
 		// TODO Auto-generated method stub
-		return jpaRepositorio.findById(id_producto).map(entityMapper::toDominio);
+		return jpaRepositorio.findById(idProducto).map(entityMapper::toDominio);
 	}
 
 	@Override
@@ -39,8 +39,8 @@ public class ProductoRepositorioImp implements IProductoRepositorio {
 	}
 
 	@Override
-	public void eliminar(int id_producto) {
-		jpaRepositorio.deleteById(id_producto);
+	public void eliminar(int idProducto) {
+		jpaRepositorio.deleteById(idProducto);
 
 	}
 

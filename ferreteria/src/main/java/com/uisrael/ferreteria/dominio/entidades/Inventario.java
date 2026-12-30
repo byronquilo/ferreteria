@@ -3,58 +3,59 @@ package com.uisrael.ferreteria.dominio.entidades;
 import java.util.Date;
 
 
+
+
 public class Inventario {
-	private int id_inevtario;
-	private int id_producto;
-	private int stock_actual;
-	private int stock_minimo;
-	private String ubicacion_bodega;
-	private Date fecha_actualizacion;
-	
-	
+	private int idInventario;
+	private int idProducto;
+	private int stockActual;
+	private int stockMinimo;
+	private String ubicacionBodega;
+	private Date fechaActualizacion;
 	public Inventario() {
 	}
-	public int getId_inevtario() {
-		return id_inevtario;
+	public int getIdInventario() {
+		return idInventario;
 	}
-	public void setId_inevtario(int id_inevtario) {
-		this.id_inevtario = id_inevtario;
+	public void setIdInventario(int idInventario) {
+		this.idInventario = idInventario;
 	}
-	public int getId_producto() {
-		return id_producto;
+	public int getIdProducto() {
+		return idProducto;
 	}
-	public void setId_producto(int id_producto) {
-		this.id_producto = id_producto;
+	public void setIdProducto(int idProducto) {
+		this.idProducto = idProducto;
 	}
-	public int getStock_actual() {
-		return stock_actual;
+	public int getStockActual() {
+		return stockActual;
 	}
-	public void setStock_actual(int stock_actual) {
-		this.stock_actual = stock_actual;
+	public void setStockActual(int stockActual) {
+		this.stockActual = stockActual;
 	}
-	public int getStock_minimo() {
-		return stock_minimo;
+	public int getStockMinimo() {
+		return stockMinimo;
 	}
-	public void setStock_minimo(int stock_minimo) {
-		this.stock_minimo = stock_minimo;
+	public void setStockMinimo(int stockMinimo) {
+		this.stockMinimo = stockMinimo;
 	}
-	public String getUbicacion_bodega() {
-		return ubicacion_bodega;
+	public String getUbicacionBodega() {
+		return ubicacionBodega;
 	}
-	public void setUbicacion_bodega(String ubicacion_bodega) {
-		this.ubicacion_bodega = ubicacion_bodega;
+	public void setUbicacionBodega(String ubicacionBodega) {
+		this.ubicacionBodega = ubicacionBodega;
 	}
-	public Date getFecha_actualizacion() {
-		return fecha_actualizacion;
+	public Date getFechaActualizacion() {
+		return fechaActualizacion;
 	}
-	public void setFecha_actualizacion(Date fecha_actualizacion) {
-		this.fecha_actualizacion = fecha_actualizacion;
+	public void setFechaActualizacion(Date fechaActualizacion) {
+		this.fechaActualizacion = fechaActualizacion;
 	}
 	@Override
 	public String toString() {
-		return "Inventario [id_inevtario=" + id_inevtario + ", id_producto=" + id_producto + ", stock_actual="
-				+ stock_actual + ", stock_minimo=" + stock_minimo + ", ubicacion_bodega=" + ubicacion_bodega
-				+ ", fecha_actualizacion=" + fecha_actualizacion + "]";
+		return "Inventario [idInventario=" + idInventario + ", idProducto=" + idProducto + ", stockActual="
+				+ stockActual + ", stockMinimo=" + stockMinimo + ", ubicacionBodega=" + ubicacionBodega
+				+ ", fechaActualizacion=" + fechaActualizacion + "]";
 	}
+	
 	
 }

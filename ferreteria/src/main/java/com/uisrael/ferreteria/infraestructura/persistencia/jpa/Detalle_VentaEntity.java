@@ -18,13 +18,12 @@ public class Detalle_VentaEntity implements Serializable {
 	private static final long serialVersionUID = 1L;
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Id
-	private int id_detalle_venta;
-	private int id_venta;
-	private int id_producto;
-	@Column(length = 30)
+	private int idDetalleVenta;
+	private int idVenta;
+	private int idProducto;
 	private int cantidad;
 	@Column(precision = 10, scale = 2)//crea como decimal 
-	private BigDecimal precio_unitario;
+	private BigDecimal precioUnitario;
 	@Column(precision = 10, scale = 2)//crea como decimal 
 	private BigDecimal subtotal;
 	

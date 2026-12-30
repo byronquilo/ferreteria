@@ -6,13 +6,13 @@ import jakarta.validation.constraints.NotBlank;
 import lombok.Data;
 @Data
 public class ClienteRequestDTO {
-	private int id_cliente;
+	private int idCliente;
 	@NotBlank
 	private String identificacion;
 	private String nombre;
 	private String telefono;
 	private String correo;
 	private String direccion;	
-	private Date fecha_registro;
+	private Date fechaRegistro;
 
 }

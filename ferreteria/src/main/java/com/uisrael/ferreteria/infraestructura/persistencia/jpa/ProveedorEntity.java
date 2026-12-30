@@ -20,11 +20,11 @@ public class ProveedorEntity implements Serializable  {
 	private static final long serialVersionUID = 1L;
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Id
-	private int id_proveedor;
+	private int idProveedor;
 	@Column(length = 80)
 	private String ruc;
 	@Column(length = 80)
-	private String nombre_empresa;
+	private String nombreEmpresa;
 	@Column(length = 80)
 	private String contacto;
 	@Column(length = 13)

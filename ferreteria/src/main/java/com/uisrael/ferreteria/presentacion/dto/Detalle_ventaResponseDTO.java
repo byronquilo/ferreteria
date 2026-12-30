@@ -3,29 +3,29 @@ package com.uisrael.ferreteria.presentacion.dto;
 import java.math.BigDecimal;
 
 public class Detalle_ventaResponseDTO {
-	private int id_detalle_venta;
-	private int id_venta;
-	private int id_producto;
+	private int idDetalleVenta;
+	private int idVenta;
+	private int idProducto;
 	private int cantidad;
-	private BigDecimal precio_unitario;
+	private BigDecimal precioUnitario;
 	private BigDecimal subtotal;
-	public int getId_detalle_venta() {
-		return id_detalle_venta;
+	public int getIdDetalleVenta() {
+		return idDetalleVenta;
 	}
-	public void setId_detalle_venta(int id_detalle_venta) {
-		this.id_detalle_venta = id_detalle_venta;
+	public void setIdDetalleVenta(int idDetalleVenta) {
+		this.idDetalleVenta = idDetalleVenta;
 	}
-	public int getId_venta() {
-		return id_venta;
+	public int getIdVenta() {
+		return idVenta;
 	}
-	public void setId_venta(int id_venta) {
-		this.id_venta = id_venta;
+	public void setIdVenta(int idVenta) {
+		this.idVenta = idVenta;
 	}
-	public int getId_producto() {
-		return id_producto;
+	public int getIdProducto() {
+		return idProducto;
 	}
-	public void setId_producto(int id_producto) {
-		this.id_producto = id_producto;
+	public void setIdProducto(int idProducto) {
+		this.idProducto = idProducto;
 	}
 	public int getCantidad() {
 		return cantidad;
@@ -33,11 +33,11 @@ public class Detalle_ventaResponseDTO {
 	public void setCantidad(int cantidad) {
 		this.cantidad = cantidad;
 	}
-	public BigDecimal getPrecio_unitario() {
-		return precio_unitario;
+	public BigDecimal getPrecioUnitario() {
+		return precioUnitario;
 	}
-	public void setPrecio_unitario(BigDecimal precio_unitario) {
-		this.precio_unitario = precio_unitario;
+	public void setPrecioUnitario(BigDecimal precioUnitario) {
+		this.precioUnitario = precioUnitario;
 	}
 	public BigDecimal getSubtotal() {
 		return subtotal;
@@ -45,5 +45,5 @@ public class Detalle_ventaResponseDTO {
 	public void setSubtotal(BigDecimal subtotal) {
 		this.subtotal = subtotal;
 	}
-
+	
 }

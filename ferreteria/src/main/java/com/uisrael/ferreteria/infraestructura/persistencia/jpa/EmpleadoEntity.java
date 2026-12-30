@@ -19,8 +19,8 @@ public class EmpleadoEntity implements Serializable {
 	private static final long serialVersionUID = 1L;
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Id
-	private int id_empleado;
-	private int id_rol;
+	private int idEmpleado;
+	private int idRol;
 	@Column(length = 10)
 	private String cedula;
 	@Column(length = 80)
@@ -32,6 +32,6 @@ public class EmpleadoEntity implements Serializable {
 	private String correo;
 	@Column(precision = 10, scale = 2)//crea como decimal 
 	private BigDecimal sueldo;
-	private Date fecha_ingreso;
+	private Date fechaIngreso;
 	private boolean estado;
 }

@@ -25,9 +25,9 @@ public class VentaRepositorioImp implements IVentaRepositorio {
 	}
 
 	@Override
-	public Optional<Venta> buscarPorId(int id_venta) {
+	public Optional<Venta> buscarPorId(int idVenta) {
 		// TODO Auto-generated method stub
-		return jpaRepositorio.findById(id_venta).map(entityMapper::toDominio);
+		return jpaRepositorio.findById(idVenta).map(entityMapper::toDominio);
 	}
 
 	@Override
@@ -37,8 +37,8 @@ public class VentaRepositorioImp implements IVentaRepositorio {
 	}
 
 	@Override
-	public void elminar(int id_venta) {
-		jpaRepositorio.deleteById(id_venta);
+	public void elminar(int idVenta) {
+		jpaRepositorio.deleteById(idVenta);
 		
 	}
 

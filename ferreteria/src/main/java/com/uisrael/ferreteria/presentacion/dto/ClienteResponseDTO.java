@@ -3,18 +3,18 @@ package com.uisrael.ferreteria.presentacion.dto;
 import java.util.Date;
 
 public class ClienteResponseDTO {
-	private int id_cliente;
+	private int idCliente;
 	private String identificacion;
 	private String nombre;
 	private String telefono;
 	private String correo;
 	private String direccion;	
-	private Date fecha_registro;
-	public int getId_cliente() {
-		return id_cliente;
+	private Date fechaRegistro;
+	public int getIdCliente() {
+		return idCliente;
 	}
-	public void setId_cliente(int id_cliente) {
-		this.id_cliente = id_cliente;
+	public void setIdCliente(int idCliente) {
+		this.idCliente = idCliente;
 	}
 	public String getIdentificacion() {
 		return identificacion;
@@ -46,11 +46,11 @@ public class ClienteResponseDTO {
 	public void setDireccion(String direccion) {
 		this.direccion = direccion;
 	}
-	public Date getFecha_registro() {
-		return fecha_registro;
+	public Date getFechaRegistro() {
+		return fechaRegistro;
 	}
-	public void setFecha_registro(Date fecha_registro) {
-		this.fecha_registro = fecha_registro;
+	public void setFechaRegistro(Date fechaRegistro) {
+		this.fechaRegistro = fechaRegistro;
 	}
 
 }

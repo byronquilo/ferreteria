@@ -6,8 +6,8 @@ import com.uisrael.ferreteria.dominio.entidades.Inventario;
 
 public interface IInventarioCasoUso {
 	Inventario guardar (Inventario inventario);
-	Inventario buscarPorId(int id_inevtario);
+	Inventario buscarPorId(int idInventario);
 	List<Inventario>listarInventario();
-	void eliminar (int id_inevtario);
+	void eliminar (int idInventario);
 
 }

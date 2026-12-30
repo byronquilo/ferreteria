@@ -6,12 +6,12 @@ import java.util.Date;
 import lombok.Data;
 @Data
 public class VentaRequestDTO {
-	private int id_venta;
-	private int id_cliente;
-	private int id_empleado;
-	private String numero_factura;
-	private Date fecha_venta;
-	private BigDecimal sub_total;
+	private int idVenta;
+	private int idCliente;
+	private int idEmpleado;
+	private String numeroFactura;
+	private Date fechaVenta;
+	private BigDecimal subTotal;
 	private BigDecimal total;
 	private boolean estado;
 

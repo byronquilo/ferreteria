@@ -21,7 +21,7 @@ public class RolEntity implements Serializable {
 	private static final long serialVersionUID = 1L;
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Id
-	private int id_rol;
+	private int idRol;
 	@Column(length = 80)
 	private String nombre;
 	@Column(length = 200)

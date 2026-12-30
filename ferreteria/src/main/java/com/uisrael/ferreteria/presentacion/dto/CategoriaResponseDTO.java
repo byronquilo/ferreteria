@@ -1,14 +1,14 @@
 package com.uisrael.ferreteria.presentacion.dto;
 
 public class CategoriaResponseDTO {
-	private int id_categoria;
+	private int idCategoria;
 	private String nombre;
 	private String descripcion;
-	public int getId_categoria() {
-		return id_categoria;
+	public int getIdCategoria() {
+		return idCategoria;
 	}
-	public void setId_categoria(int id_categoria) {
-		this.id_categoria = id_categoria;
+	public void setIdCategoria(int idCategoria) {
+		this.idCategoria = idCategoria;
 	}
 	public String getNombre() {
 		return nombre;
@@ -22,5 +22,6 @@ public class CategoriaResponseDTO {
 	public void setDescripcion(String descripcion) {
 		this.descripcion = descripcion;
 	}
+	
 
 }

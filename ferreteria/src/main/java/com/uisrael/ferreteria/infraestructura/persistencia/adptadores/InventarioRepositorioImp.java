@@ -30,9 +30,9 @@ public class InventarioRepositorioImp implements IInventarioRepositorio {
 	}
 
 	@Override
-	public Optional<Inventario> buscarPorId(int id_inevtario) {
+	public Optional<Inventario> buscarPorId(int idInventario) {
 		// TODO Auto-generated method stub
-		return jpaRepositorio.findById(id_inevtario).map(entityMapper::toDominio);
+		return jpaRepositorio.findById(idInventario).map(entityMapper::toDominio);
 	}
 
 	@Override
@@ -42,8 +42,8 @@ public class InventarioRepositorioImp implements IInventarioRepositorio {
 	}
 
 	@Override
-	public void eliminar(int id_inevtario) {
-		jpaRepositorio.deleteById(id_inevtario);	
+	public void eliminar(int idInventario) {
+		jpaRepositorio.deleteById(idInventario);	
 	}
 
 }

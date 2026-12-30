@@ -28,9 +28,9 @@ public class CompraRepositorioImp implements ICompraRepositorio {
 	}
 
 	@Override
-	public Optional<Compra> buscarPorId(int id_compra) {
+	public Optional<Compra> buscarPorId(int idCompra) {
 		// TODO Auto-generated method stub
-		return jpaRepositorio.findById(id_compra).map(entityMapper::toDominio);
+		return jpaRepositorio.findById(idCompra).map(entityMapper::toDominio);
 	}
 
 	@Override
@@ -40,8 +40,8 @@ public class CompraRepositorioImp implements ICompraRepositorio {
 	}
 
 	@Override
-	public void eliminar(int id_compra) {
-		jpaRepositorio.deleteById(id_compra);
+	public void eliminar(int idCompra) {
+		jpaRepositorio.deleteById(idCompra);
 		
 	}
 

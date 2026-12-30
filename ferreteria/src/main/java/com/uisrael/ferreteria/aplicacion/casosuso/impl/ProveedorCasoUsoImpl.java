@@ -21,9 +21,9 @@ public class ProveedorCasoUsoImpl implements IProveedorCasoUso {
 	}
 
 	@Override
-	public Proveedor buscarPorId(int id_proveedor) {
+	public Proveedor buscarPorId(int idProveedor) {
 		// TODO Auto-generated method stub
-		return repositorio.buscarPorId(id_proveedor).orElseThrow(() -> new RuntimeException("Proveedor no encontrado"));
+		return repositorio.buscarPorId(idProveedor).orElseThrow(() -> new RuntimeException("Proveedor no encontrado"));
 	}
 
 	@Override
@@ -33,9 +33,9 @@ public class ProveedorCasoUsoImpl implements IProveedorCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id_proveedor) {
+	public void eliminar(int idProveedor) {
 		// TODO Auto-generated method stub
-		repositorio.eliminar(id_proveedor);
+		repositorio.eliminar(idProveedor);
 	}
 
 }

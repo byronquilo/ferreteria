@@ -6,8 +6,8 @@ import com.uisrael.ferreteria.dominio.entidades.Pago;
 
 public interface IPagoCasoUso {
 	Pago guardar (Pago pago);
-	Pago buscarPorId (int id_pago);
+	Pago buscarPorId (int idPago);
 	List<Pago>listarPago();
-	void elminar (int id_pago);
+	void elminar (int idPago);
 
 }

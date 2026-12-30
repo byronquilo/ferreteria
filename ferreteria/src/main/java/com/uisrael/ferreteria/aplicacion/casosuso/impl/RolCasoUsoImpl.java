@@ -21,9 +21,9 @@ public class RolCasoUsoImpl implements IRolCasoUso {
 	}
 
 	@Override
-	public Rol buscarPorId(int id_rol) {
+	public Rol buscarPorId(int idRol) {
 		// TODO Auto-generated method stub
-		return repositorio.buscarPorId(id_rol).orElseThrow(() -> new RuntimeException("Producto no encontrado"));
+		return repositorio.buscarPorId(idRol).orElseThrow(() -> new RuntimeException("Producto no encontrado"));
 	}
 
 	@Override
@@ -33,9 +33,9 @@ public class RolCasoUsoImpl implements IRolCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id_rol) {
+	public void eliminar(int idRol) {
 		// TODO Auto-generated method stub
-		repositorio.eliminar(id_rol);
+		repositorio.eliminar(idRol);
 	}
 
 }

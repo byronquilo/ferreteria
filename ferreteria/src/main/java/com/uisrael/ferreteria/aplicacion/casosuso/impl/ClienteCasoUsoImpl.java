@@ -21,9 +21,9 @@ public class ClienteCasoUsoImpl implements IClienteCasoUso {
 	}
 
 	@Override
-	public Cliente buscarPorId(int id_cliente) {
+	public Cliente buscarPorId(int idCliente) {
 		// TODO Auto-generated method stub
-		return  repositorio.buscarPorId(id_cliente).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
+		return  repositorio.buscarPorId(idCliente).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
 	}
 
 	@Override
@@ -33,9 +33,9 @@ public class ClienteCasoUsoImpl implements IClienteCasoUso {
 	}
 
 	@Override
-	public void elminar(int id_cliente) {
+	public void elminar(int idCliente) {
 		// TODO Auto-generated method stub
-		repositorio.elminar(id_cliente);
+		repositorio.elminar(idCliente);
 	}
 
 }

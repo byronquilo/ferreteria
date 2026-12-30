@@ -3,16 +3,16 @@ package com.uisrael.ferreteria.dominio.entidades;
 
 
 public class Rol {
-	private int id_rol;
+	private int idRol;
 	private String nombre;
 	private String descripcion;
 	public Rol() {
 	}
-	public int getId_rol() {
-		return id_rol;
+	public int getIdRol() {
+		return idRol;
 	}
-	public void setId_rol(int id_rol) {
-		this.id_rol = id_rol;
+	public void setId_rol(int idRol) {
+		this.idRol = idRol;
 	}
 	public String getNombre() {
 		return nombre;
@@ -28,7 +28,7 @@ public class Rol {
 	}
 	@Override
 	public String toString() {
-		return "Rol [id_rol=" + id_rol + ", nombre=" + nombre + ", descripcion=" + descripcion + "]";
+		return "Rol [id_rol=" + idRol + ", nombre=" + nombre + ", descripcion=" + descripcion + "]";
 	}
 	
 	

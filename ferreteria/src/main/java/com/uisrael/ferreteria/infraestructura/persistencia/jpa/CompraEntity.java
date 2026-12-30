@@ -20,12 +20,12 @@ public class CompraEntity implements Serializable{
 	private static final long serialVersionUID = 1L;
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Id
-	private int id_compra;
-	private int id_proveedor;
-	private int id_empleado;
+	private int idCompra;
+	private int idProveedor;
+	private int idEmpleado;
 	@Column(length = 30)
-	private String numero_compra;
-	private Date fecha_venta;
+	private String numeroCompra;
+	private Date fechaVenta;
 	@Column(precision = 10, scale = 2)//crea como decimal 
 	private BigDecimal total;
 	private boolean estado;

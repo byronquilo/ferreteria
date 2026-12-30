@@ -26,8 +26,8 @@ public class CategoriaRepositorioImp implements ICategoriaRepositorio {
 	}
 
 	@Override
-	public Optional<Categoria> buscarPorId(int id_categoria) {
-		return jpaRepositorio.findById(id_categoria).map(entityMapper::toDominio);
+	public Optional<Categoria> buscarPorId(int idCategoria) {
+		return jpaRepositorio.findById(idCategoria).map(entityMapper::toDominio);
 	}
 
 	@Override
@@ -37,9 +37,12 @@ public class CategoriaRepositorioImp implements ICategoriaRepositorio {
 	}
 
 	@Override
-	public void elminar(int id_categoria) {
-		jpaRepositorio.deleteById(id_categoria);
+	public void elminar(int idCategoria) {
+		// TODO Auto-generated method stub
+		jpaRepositorio.deleteById(idCategoria);
 		
 	}
+
+	
 
 }

@@ -7,8 +7,8 @@ import com.uisrael.ferreteria.dominio.entidades.Compra;
 
 public interface ICompraRepositorio {
 	Compra guardar (Compra compra);
-	Optional<Compra> buscarPorId(int id_compra);
+	Optional<Compra> buscarPorId(int idCompra);
 	List<Compra>listarCompra();
-	void eliminar(int id_compra);
+	void eliminar(int idCompra);
 
 }

@@ -7,8 +7,8 @@ import com.uisrael.ferreteria.dominio.entidades.Proveedor;
 
 public interface IProveedorCasoUso {
 	Proveedor guardar (Proveedor proveedor);
-	Proveedor buscarPorId(int id_proveedor);
+	Proveedor buscarPorId(int idProveedor);
 	List<Proveedor>listarProveedor();
-	void eliminar (int id_proveedor);
+	void eliminar (int idProveedor);
 
 }

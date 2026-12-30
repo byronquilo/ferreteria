@@ -6,8 +6,8 @@ import com.uisrael.ferreteria.dominio.entidades.Rol;
 
 public interface IRolCasoUso {
 	Rol guardar(Rol rol);
-	Rol buscarPorId (int id_rol);
+	Rol buscarPorId (int idRol);
 	List<Rol>listarRol();
-	void eliminar (int id_rol);
+	void eliminar (int idRol);
 
 }
